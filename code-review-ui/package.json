@@ -1,0 +1,30 @@
+{
+  "name": "code-review-ui",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview"
+  },
+  "dependencies": {
+    "@monaco-editor/react": "^4.6.0",
+    "express": "^5.2.1",
+    "framer-motion": "^10.16.16",
+    "http-proxy-middleware": "^3.0.5",
+    "jspdf": "^2.5.2",
+    "lucide-react": "^0.314.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "react-router-dom": "^6.20.1",
+    "recharts": "^2.10.5"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.4.1",
+    "autoprefixer": "^10.4.17",
+    "postcss": "^8.4.32",
+    "tailwindcss": "^3.4.1",
+    "vite": "^5.4.11"
+  }
+}

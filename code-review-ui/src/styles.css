@@ -1,0 +1,163 @@
+@import url('https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&display=swap');
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  * {
+    @apply box-border;
+  }
+
+  html {
+    @apply scroll-smooth;
+  }
+
+  body {
+    @apply text-slate-100;
+    font-family: 'Manrope', 'Segoe UI', 'Helvetica Neue', Arial, sans-serif;
+    background:
+      radial-gradient(1100px 650px at 8% -15%, rgba(14, 165, 233, 0.16), transparent 60%),
+      radial-gradient(900px 500px at 92% -10%, rgba(20, 184, 166, 0.13), transparent 58%),
+      linear-gradient(180deg, #020617 0%, #0b1120 52%, #020617 100%);
+    background-attachment: fixed;
+    letter-spacing: 0.01em;
+  }
+}
+
+@layer components {
+  .container-custom {
+    @apply max-w-[1220px] mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  .card {
+    @apply rounded-2xl border border-slate-700/70 bg-slate-900/70 shadow-lg shadow-slate-950/50 transition-all duration-200;
+    backdrop-filter: blur(6px);
+  }
+
+  .card-hover {
+    @apply card cursor-pointer hover:-translate-y-0.5 hover:border-cyan-700/60 hover:bg-slate-900/80 hover:shadow-cyan-950/40;
+  }
+
+  .btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-5 py-2.5 font-semibold text-white transition-all duration-200;
+    background: linear-gradient(135deg, rgb(8, 145, 178) 0%, rgb(37, 99, 235) 100%);
+    box-shadow: 0 10px 24px rgba(14, 116, 144, 0.28);
+  }
+
+  .btn-primary:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 14px 28px rgba(14, 116, 144, 0.35);
+  }
+
+  .btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl px-4 py-2 font-medium text-slate-100 transition-colors;
+    @apply border border-slate-600/70 bg-slate-800/85 hover:bg-slate-700/90;
+  }
+
+  .btn-small {
+    @apply inline-flex items-center justify-center gap-1.5 rounded-lg px-3 py-1.5 text-sm font-medium text-slate-200 transition-colors;
+    @apply border border-slate-600/60 bg-slate-800/80 hover:bg-slate-700/90;
+  }
+
+  .input-field {
+    @apply w-full rounded-xl border border-slate-600/75 bg-slate-900/85 px-4 py-2.5 text-slate-100 placeholder-slate-400 transition-all;
+    @apply focus:border-cyan-500 focus:outline-none focus:ring-2 focus:ring-cyan-500/35;
+  }
+
+  .badge {
+    @apply inline-flex items-center gap-1 rounded-full px-2.5 py-1 text-xs font-semibold;
+  }
+
+  .badge-critical {
+    @apply badge border border-rose-700/50 bg-rose-950/50 text-rose-200;
+  }
+
+  .badge-high {
+    @apply badge border border-orange-700/50 bg-orange-950/50 text-orange-200;
+  }
+
+  .badge-medium {
+    @apply badge border border-amber-700/50 bg-amber-950/45 text-amber-200;
+  }
+
+  .badge-low {
+    @apply badge border border-cyan-700/45 bg-cyan-950/45 text-cyan-200;
+  }
+
+  .section-title {
+    @apply mb-6 text-[1.9rem] font-extrabold tracking-tight text-slate-100;
+  }
+
+  .subsection-title {
+    @apply mb-3 text-lg font-semibold tracking-tight text-slate-100;
+  }
+
+  .surface-panel {
+    @apply rounded-2xl border border-slate-700/65 bg-slate-900/60;
+  }
+
+  .kpi-card {
+    @apply rounded-xl border border-slate-700/65 bg-slate-900/75 p-4;
+  }
+
+  .page-header {
+    @apply mb-8 flex items-end justify-between gap-4;
+  }
+
+  .page-title {
+    @apply text-3xl sm:text-4xl font-extrabold tracking-tight text-white;
+  }
+
+  .page-subtitle {
+    @apply mt-1 text-slate-300;
+  }
+
+  .fade-in {
+    animation: fadeIn 0.5s ease-in;
+  }
+
+  .slide-up {
+    animation: slideUp 0.5s ease-out;
+  }
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(15, 23, 42, 0.55);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(56, 189, 248, 0.35);
+  border-radius: 999px;
+  border: 2px solid rgba(2, 6, 23, 0.5);
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(56, 189, 248, 0.55);
+}

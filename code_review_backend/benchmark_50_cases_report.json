@@ -1,0 +1,748 @@
+{
+  "summary": {
+    "total_cases": 50,
+    "passed_cases": 50,
+    "pass_rate_percent": 100.0,
+    "current_tier": {
+      "total": 35,
+      "passed": 35,
+      "pass_rate_percent": 100.0
+    },
+    "advanced_tier": {
+      "total": 15,
+      "passed": 15,
+      "pass_rate_percent": 100.0
+    },
+    "false_positive_cases": 0,
+    "most_missed_error_types": [],
+    "improvement_ideas": []
+  },
+  "results": [
+    {
+      "case_id": 1,
+      "title": "syntax_missing_colon",
+      "tier": "current",
+      "expected": [
+        "SyntaxError"
+      ],
+      "detected": [
+        "SyntaxError"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 1
+    },
+    {
+      "case_id": 2,
+      "title": "undefined_name",
+      "tier": "current",
+      "expected": [
+        "NameError"
+      ],
+      "detected": [
+        "NameError"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 1
+    },
+    {
+      "case_id": 3,
+      "title": "division_by_zero_literal",
+      "tier": "current",
+      "expected": [
+        "ZeroDivisionError"
+      ],
+      "detected": [
+        "UnusedVariable",
+        "ZeroDivisionError"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 3
+    },
+    {
+      "case_id": 4,
+      "title": "eval_usage",
+      "tier": "current",
+      "expected": [
+        "SecurityIssue"
+      ],
+      "detected": [
+        "SecurityIssue"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 1
+    },
+    {
+      "case_id": 5,
+      "title": "exec_usage",
+      "tier": "current",
+      "expected": [
+        "SecurityIssue"
+      ],
+      "detected": [
+        "SecurityIssue"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 1
+    },
+    {
+      "case_id": 6,
+      "title": "hardcoded_password",
+      "tier": "current",
+      "expected": [
+        "SecurityIssue"
+      ],
+      "detected": [
+        "SecurityIssue",
+        "UnusedVariable"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 2
+    },
+    {
+      "case_id": 7,
+      "title": "mutable_default_list",
+      "tier": "current",
+      "expected": [
+        "DesignIssue"
+      ],
+      "detected": [
+        "DesignIssue"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 1
+    },
+    {
+      "case_id": 8,
+      "title": "bare_except",
+      "tier": "current",
+      "expected": [
+        "CodeQualityIssue"
+      ],
+      "detected": [
+        "CodeQualityIssue",
+        "UnusedVariable",
+        "ZeroDivisionError"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 4
+    },
+    {
+      "case_id": 9,
+      "title": "int_input_conversion",
+      "tier": "current",
+      "expected": [
+        "ValueError"
+      ],
+      "detected": [
+        "UnusedVariable",
+        "ValueError"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 3
+    },
+    {
+      "case_id": 10,
+      "title": "float_conversion",
+      "tier": "current",
+      "expected": [
+        "NameError",
+        "ValueError"
+      ],
+      "detected": [
+        "NameError",
+        "UnusedVariable",
+        "ValueError"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 3
+    },
+    {
+      "case_id": 11,
+      "title": "invalid_len_operand",
+      "tier": "current",
+      "expected": [
+        "TypeError"
+      ],
+      "detected": [
+        "TypeError"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 1
+    },
+    {
+      "case_id": 12,
+      "title": "literal_index_out_of_range",
+      "tier": "current",
+      "expected": [
+        "IndexError"
+      ],
+      "detected": [
+        "IndexError",
+        "UnusedVariable"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 2
+    },
+    {
+      "case_id": 13,
+      "title": "literal_missing_key",
+      "tier": "current",
+      "expected": [
+        "KeyError"
+      ],
+      "detected": [
+        "KeyError",
+        "UnusedVariable"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 2
+    },
+    {
+      "case_id": 14,
+      "title": "invalid_attribute",
+      "tier": "current",
+      "expected": [
+        "AttributeError"
+      ],
+      "detected": [
+        "AttributeError"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 1
+    },
+    {
+      "case_id": 15,
+      "title": "infinite_while_true",
+      "tier": "current",
+      "expected": [
+        "InfiniteLoop"
+      ],
+      "detected": [
+        "InfiniteLoop",
+        "UnusedVariable"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 2
+    },
+    {
+      "case_id": 16,
+      "title": "dead_code_after_return",
+      "tier": "current",
+      "expected": [
+        "DeadCode"
+      ],
+      "detected": [
+        "DeadCode"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 1
+    },
+    {
+      "case_id": 17,
+      "title": "deep_nested_loops",
+      "tier": "current",
+      "expected": [
+        "PerformanceIssue"
+      ],
+      "detected": [
+        "NameError",
+        "PerformanceIssue"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 4
+    },
+    {
+      "case_id": 18,
+      "title": "str_plus_int_from_fn",
+      "tier": "current",
+      "expected": [
+        "TypeError"
+      ],
+      "detected": [
+        "TypeError"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 1
+    },
+    {
+      "case_id": 19,
+      "title": "int_plus_str_from_fn",
+      "tier": "current",
+      "expected": [
+        "TypeError"
+      ],
+      "detected": [
+        "TypeError"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 1
+    },
+    {
+      "case_id": 20,
+      "title": "str_literal_plus_non_str",
+      "tier": "current",
+      "expected": [
+        "TypeError"
+      ],
+      "detected": [
+        "TypeError"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 1
+    },
+    {
+      "case_id": 21,
+      "title": "open_without_with",
+      "tier": "current",
+      "expected": [
+        "CodeQualityIssue"
+      ],
+      "detected": [
+        "CodeQualityIssue",
+        "UnusedVariable"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 2
+    },
+    {
+      "case_id": 22,
+      "title": "unused_variable",
+      "tier": "current",
+      "expected": [
+        "UnusedVariable"
+      ],
+      "detected": [
+        "UnusedVariable"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 1
+    },
+    {
+      "case_id": 23,
+      "title": "division_by_zero_no_space",
+      "tier": "current",
+      "expected": [
+        "ZeroDivisionError"
+      ],
+      "detected": [
+        "NameError",
+        "UnusedVariable",
+        "ZeroDivisionError"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 4
+    },
+    {
+      "case_id": 24,
+      "title": "unchecked_dict_access",
+      "tier": "current",
+      "expected": [
+        "KeyError",
+        "NameError"
+      ],
+      "detected": [
+        "KeyError",
+        "NameError",
+        "UnusedVariable"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 3
+    },
+    {
+      "case_id": 25,
+      "title": "unchecked_index_access",
+      "tier": "current",
+      "expected": [
+        "IndexError",
+        "NameError"
+      ],
+      "detected": [
+        "IndexError",
+        "NameError",
+        "UnusedVariable"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 3
+    },
+    {
+      "case_id": 26,
+      "title": "pass_zero_to_divisor_fn",
+      "tier": "current",
+      "expected": [
+        "ZeroDivisionError"
+      ],
+      "detected": [
+        "ZeroDivisionError"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 2
+    },
+    {
+      "case_id": 27,
+      "title": "direct_numeric_conversion_from_input",
+      "tier": "current",
+      "expected": [
+        "ValueError"
+      ],
+      "detected": [
+        "ValueError"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 2
+    },
+    {
+      "case_id": 28,
+      "title": "hardcoded_password_doublequote",
+      "tier": "current",
+      "expected": [
+        "SecurityIssue"
+      ],
+      "detected": [
+        "SecurityIssue",
+        "UnusedVariable"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 2
+    },
+    {
+      "case_id": 29,
+      "title": "name_error_in_expr",
+      "tier": "current",
+      "expected": [
+        "NameError"
+      ],
+      "detected": [
+        "NameError"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 1
+    },
+    {
+      "case_id": 30,
+      "title": "len_on_float",
+      "tier": "current",
+      "expected": [
+        "TypeError"
+      ],
+      "detected": [
+        "TypeError"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 1
+    },
+    {
+      "case_id": 31,
+      "title": "bare_except_with_log",
+      "tier": "current",
+      "expected": [
+        "CodeQualityIssue",
+        "NameError"
+      ],
+      "detected": [
+        "CodeQualityIssue",
+        "NameError"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 2
+    },
+    {
+      "case_id": 32,
+      "title": "mutable_default_dict",
+      "tier": "current",
+      "expected": [
+        "DesignIssue"
+      ],
+      "detected": [
+        "DesignIssue"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 1
+    },
+    {
+      "case_id": 33,
+      "title": "dead_code_after_raise",
+      "tier": "current",
+      "expected": [
+        "DeadCode"
+      ],
+      "detected": [
+        "DeadCode"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 1
+    },
+    {
+      "case_id": 34,
+      "title": "guarded_dict_access_clean",
+      "tier": "current",
+      "expected": [],
+      "detected": [],
+      "missed": [],
+      "passed": true,
+      "issue_count": 0
+    },
+    {
+      "case_id": 35,
+      "title": "guarded_list_access_clean",
+      "tier": "current",
+      "expected": [],
+      "detected": [],
+      "missed": [],
+      "passed": true,
+      "issue_count": 0
+    },
+    {
+      "case_id": 36,
+      "title": "none_attribute_runtime",
+      "tier": "advanced",
+      "expected": [
+        "AttributeError"
+      ],
+      "detected": [
+        "AttributeError"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 1
+    },
+    {
+      "case_id": 37,
+      "title": "possible_zero_division_variable",
+      "tier": "advanced",
+      "expected": [
+        "ZeroDivisionError"
+      ],
+      "detected": [
+        "NameError",
+        "ZeroDivisionError"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 2
+    },
+    {
+      "case_id": 38,
+      "title": "missing_recursive_base",
+      "tier": "advanced",
+      "expected": [
+        "RecursionError"
+      ],
+      "detected": [
+        "RecursionError"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 1
+    },
+    {
+      "case_id": 39,
+      "title": "socket_not_closed",
+      "tier": "advanced",
+      "expected": [
+        "CodeQualityIssue"
+      ],
+      "detected": [
+        "CodeQualityIssue"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 1
+    },
+    {
+      "case_id": 40,
+      "title": "sql_injection_string_build",
+      "tier": "advanced",
+      "expected": [
+        "SecurityIssue"
+      ],
+      "detected": [
+        "SecurityIssue",
+        "TypeError",
+        "UnusedVariable"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 3
+    },
+    {
+      "case_id": 41,
+      "title": "command_injection_os_system",
+      "tier": "advanced",
+      "expected": [
+        "SecurityIssue"
+      ],
+      "detected": [
+        "SecurityIssue"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 1
+    },
+    {
+      "case_id": 42,
+      "title": "insecure_random_token",
+      "tier": "advanced",
+      "expected": [
+        "SecurityIssue"
+      ],
+      "detected": [
+        "SecurityIssue",
+        "UnusedVariable"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 2
+    },
+    {
+      "case_id": 43,
+      "title": "thread_race_condition",
+      "tier": "advanced",
+      "expected": [
+        "ConcurrencyIssue"
+      ],
+      "detected": [
+        "ConcurrencyIssue",
+        "UnusedVariable"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 2
+    },
+    {
+      "case_id": 44,
+      "title": "string_concat_in_loop",
+      "tier": "advanced",
+      "expected": [
+        "PerformanceIssue"
+      ],
+      "detected": [
+        "NameError",
+        "PerformanceIssue",
+        "UnusedVariable"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 3
+    },
+    {
+      "case_id": 45,
+      "title": "except_pass_swallow",
+      "tier": "advanced",
+      "expected": [
+        "CodeQualityIssue"
+      ],
+      "detected": [
+        "CodeQualityIssue",
+        "NameError"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 2
+    },
+    {
+      "case_id": 46,
+      "title": "off_by_one",
+      "tier": "advanced",
+      "expected": [
+        "IndexError",
+        "OffByOneError"
+      ],
+      "detected": [
+        "IndexError",
+        "OffByOneError"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 2
+    },
+    {
+      "case_id": 47,
+      "title": "constant_false_branch",
+      "tier": "advanced",
+      "expected": [
+        "DeadCode"
+      ],
+      "detected": [
+        "DeadCode"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 1
+    },
+    {
+      "case_id": 48,
+      "title": "inconsistent_return_types",
+      "tier": "advanced",
+      "expected": [
+        "SemanticIssue"
+      ],
+      "detected": [
+        "SemanticIssue"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 1
+    },
+    {
+      "case_id": 49,
+      "title": "shadow_builtin",
+      "tier": "advanced",
+      "expected": [
+        "CodeQualityIssue"
+      ],
+      "detected": [
+        "CodeQualityIssue"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 1
+    },
+    {
+      "case_id": 50,
+      "title": "negative_input_contract",
+      "tier": "advanced",
+      "expected": [
+        "ValueError"
+      ],
+      "detected": [
+        "ValueError"
+      ],
+      "missed": [],
+      "passed": true,
+      "issue_count": 1
+    }
+  ]
+}
